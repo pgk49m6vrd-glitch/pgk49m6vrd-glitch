@@ -4,11 +4,13 @@ Developer who's been coding for **7 years**, and building with **AI-assisted wor
 
 ---
 
-## 🛠️ Languages
+## 📚 What I've learned
+
+### 🛠️ Languages
 
 ![Languages](https://skillicons.dev/icons?i=py,js,ts,html,css,php,ruby,swift,rust,c,react,angular&perline=12)
 
-## 🎨 Tools
+### 🎨 Tools
 
 ![Tools](https://skillicons.dev/icons?i=figma,blender&perline=12)
 
