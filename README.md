@@ -1,16 +1,17 @@
 ## Hi there 👋
 
-<!--
-**pgk49m6vrd-glitch/pgk49m6vrd-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+## What i've learned
 
-Here are some ideas to get you started:
+### 🛠️ I know how to code in :
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Skills](https://skillicons.dev/icons?i=py,html,css,php,ruby,js,rust,react,swift,c,ts,angular&perline=12)
+
+### 🔭 I know how to use :
+
+![Skills](https://skillicons.dev/icons?i=figma&perline=12)
+
+## 🌱 I'm currently learning :
+### Language :
+
+![Skills](https://skillicons.dev/icons?i=go&perline=9)
