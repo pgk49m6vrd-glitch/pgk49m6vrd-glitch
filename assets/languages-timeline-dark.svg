@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 872 278" width="872" height="278" role="img" aria-label="Programming languages timeline from 2020 to 2026">
+  <title>Programming languages timeline (2020–2026)</title>
+  <defs>
+    <linearGradient id="line-fade-dark" gradientUnits="userSpaceOnUse" x1="9.5" y1="24" x2="866" y2="24">
+      <stop offset="0%" stop-color="#373e47" />
+      <stop offset="90%" stop-color="#373e47" />
+      <stop offset="100%" stop-color="#373e47" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+      }
+      .year {
+        font-size: 18px;
+        font-weight: 700;
+        fill: #f0f6fc;
+        letter-spacing: -0.2px;
+      }
+      .milestone {
+        font-size: 13.5px;
+        font-weight: 600;
+        fill: #4493f8;
+      }
+      .pill {
+        fill: #1c2128;
+        stroke: #373e47;
+        stroke-width: 1;
+      }
+      .pill-text {
+        font-size: 13px;
+        font-weight: 500;
+        fill: #e6edf3;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <!-- Timeline connector line -->
+  <line x1="9.5" y1="24" x2="866" y2="24" stroke="url(#line-fade-dark)" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- 2020 -->
+  <g>
+    <circle cx="9.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="2" y="58" class="year">2020</text>
+
+    <rect x="2" y="74" width="76" height="30" rx="15" class="pill" />
+    <text x="40" y="93.5" class="pill-text">Python</text>
+  </g>
+
+  <!-- 2021 -->
+  <g>
+    <circle cx="127.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="120" y="58" class="year">2021</text>
+
+    <rect x="120" y="74" width="64" height="30" rx="15" class="pill" />
+    <text x="152" y="93.5" class="pill-text">HTML</text>
+
+    <rect x="120" y="114" width="56" height="30" rx="15" class="pill" />
+    <text x="148" y="133.5" class="pill-text">CSS</text>
+  </g>
+
+  <!-- 2022 -->
+  <g>
+    <circle cx="243.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="236" y="58" class="year">2022</text>
+
+    <rect x="236" y="74" width="56" height="30" rx="15" class="pill" />
+    <text x="264" y="93.5" class="pill-text">PHP</text>
+
+    <rect x="236" y="114" width="62" height="30" rx="15" class="pill" />
+    <text x="267" y="133.5" class="pill-text">Ruby</text>
+
+    <rect x="236" y="154" width="94" height="30" rx="15" class="pill" />
+    <text x="283" y="173.5" class="pill-text">Markdown</text>
+  </g>
+
+  <!-- 2023 -->
+  <g>
+    <circle cx="381.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="374" y="58" class="year">2023</text>
+
+    <rect x="374" y="74" width="94" height="30" rx="15" class="pill" />
+    <text x="421" y="93.5" class="pill-text">JavaScript</text>
+  </g>
+
+  <!-- 2024 -->
+  <g>
+    <circle cx="515.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="508" y="58" class="year">2024</text>
+
+    <rect x="508" y="74" width="66" height="30" rx="15" class="pill" />
+    <text x="541" y="93.5" class="pill-text">React</text>
+  </g>
+
+  <!-- Mid-2025 milestone -->
+  <g>
+    <circle cx="631.5" cy="24" r="5.5" fill="#2f81f7" />
+    <text x="626" y="55" class="milestone">Mid-2025:</text>
+    <text x="626" y="73" class="milestone">started using AI</text>
+    <text x="626" y="91" class="milestone">to code</text>
+  </g>
+
+  <!-- 2026 -->
+  <g>
+    <circle cx="773.5" cy="24" r="7.5" fill="#f06c24" />
+    <text x="766" y="58" class="year">2026</text>
+
+    <rect x="766" y="74" width="62" height="30" rx="15" class="pill" />
+    <text x="797" y="93.5" class="pill-text">Swift</text>
+
+    <rect x="766" y="114" width="58" height="30" rx="15" class="pill" />
+    <text x="795" y="133.5" class="pill-text">Rust</text>
+
+    <rect x="766" y="154" width="44" height="30" rx="15" class="pill" />
+    <text x="788" y="173.5" class="pill-text">C</text>
+
+    <rect x="766" y="194" width="96" height="30" rx="15" class="pill" />
+    <text x="814" y="213.5" class="pill-text">TypeScript</text>
+
+    <rect x="766" y="234" width="78" height="30" rx="15" class="pill" />
+    <text x="805" y="253.5" class="pill-text">Angular</text>
+  </g>
+</svg>

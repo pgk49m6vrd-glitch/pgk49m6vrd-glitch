@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Developer who's been coding for **7 years**, and building with **AI-assisted workflows** for the last 2.5 years.
+Developer who's been coding for **7 years**, and building with **AI-assisted workflows** for the last 1.5 years.
 
 ---
 
@@ -8,7 +8,11 @@ Developer who's been coding for **7 years**, and building with **AI-assisted wor
 
 ### 🛠️ Languages
 
-![Languages](https://skillicons.dev/icons?i=py,js,ts,html,css,php,ruby,swift,rust,c,react,angular&perline=12)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-timeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-timeline-light.svg" />
+  <img alt="Programming languages timeline (2020–2026)" src="./assets/languages-timeline-dark.svg" />
+</picture>
 
 ### 🎨 Tools
 
