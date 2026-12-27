@@ -1,4 +1,4 @@
-## Hi there 👋
+## AtlasCore.jsx
 
 Developer who's been coding for **7 years**, and building with **AI-assisted workflows** for the last 1.5 years.
 
