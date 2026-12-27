@@ -16,9 +16,11 @@ Developer who's been coding for **7 years**, and building with **AI-assisted wor
 
 ### 🎨 Tools
 
-![Tools](https://skillicons.dev/icons?i=figma,blender&perline=12)
-
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white) ![Pixelmator Pro](https://img.shields.io/badge/Pixelmator_Pro-5E5CE6?style=for-the-badge&logoColor=white) ![Linear](https://img.shields.io/badge/Linear-5E6AD2?style=for-the-badge&logo=linear&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tools-light.svg" />
+  <img alt="Tools: Figma, Blender, Affinity, Git, GitHub, Zsh, Homebrew, Docker, Xcode, TestFlight, App Store Connect, Firebase, Notion" src="./assets/tools-dark.svg" />
+</picture>
 
 ## 🌱 Currently learning
 
